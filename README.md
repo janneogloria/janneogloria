@@ -1,15 +1,40 @@
-# Hi, I'm Jan-Neo Gloria
+# Jan-Neo Gloria
 
-## About Me
-I am **Jan-Neo Gloria**, with a flair for coding and database management skills. I thrive on tackling complex problems and crafting elegant solutions. My journey in tech started when I took the **BS Information Technology** program.
+**BS Information Technology Student | Cybersecurity & Cloud Computing**
+
+I am building practical skills in cybersecurity and cloud computing, supported by a background in programming and database management. I learn by doing: setting up lab environments, testing tools, and applying concepts hands-on.
 
 ---
 
-## Education
-**Bachelor of Science in Information Technology**  
-_New Era University_  
+## Focus Areas
+- **Cybersecurity:** Linux, networking fundamentals, reconnaissance, and web application security
+- **Cloud Computing:** AWS fundamentals, Oracle Cloud Infrastructure, and cloud data management
+- **Development & Data:** Programming, APIs, mobile development, and databases
 
-2024 - Present  
+---
+
+## Technical Skills
+
+| Category | Skills & Tools |
+|---|---|
+| **Security** | Burp Suite, Nmap, Metasploitable2, DVWA |
+| **Operating Systems** | Parrot OS, Linux Mint, Windows |
+| **Networking & Virtualization** | Cisco Packet Tracer, VirtualBox, Virtual Machines |
+| **Cloud** | AWS (fundamentals), Oracle Cloud Infrastructure |
+| **Programming** | Python, Java, JavaScript, Dart |
+| **Web, Mobile & APIs** | HTML, Flutter, APIs |
+| **Databases** | IBM DB2 Cloud |
+| **Design, Reporting & IDE** | Figma, Lucidchart, Jaspersoft Studio, Eclipse, PyCharm |
+
+---
+
+## Hands-On Lab: Security Practice Environment
+- Built a two-VM lab in VirtualBox (Linux Mint as attacker, Metasploitable2 as target) on an isolated host-only network
+- Performed network scanning with Nmap
+- Practiced SQL injection using DVWA
+- Exploited the Metasploitable2 ingreslock backdoor to gain root shell access
+
+_All security testing is performed in an isolated lab on intentionally vulnerable systems._
 
 ---
 
@@ -20,30 +45,18 @@ _New Era University_
 
 ---
 
-## Skill Sets
+## Education
+**Bachelor of Science in Information Technology**  
+_New Era University_  
+2024 - Present
 
-### Programming
-- Java  
-- JavaScript
-- Python 
+---
 
-### Databases
-- IBM DB2 Cloud  
-
-### Tools
-- Lucidchart  
-- Jaspersoft Studio  
-- Eclipse  
-- HTML
-- Figma
+## Currently Learning
+Expanding my knowledge in offensive and defensive security and cloud technologies, and open to learning new tools.
 
 ---
 
 ## Contact Me
 -  LinkedIn: [Jan-Neo Gloria](https://www.linkedin.com/in/jan-neo-gloria-107820363/)
--  Email: janneogloria22@gmail.com  
-
----
-
-## Fun Fact
-I enjoy solving challenging problems and continuously learning new technologies to improve my craft.
+-  Email: janneogloria22@gmail.com
