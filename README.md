@@ -17,10 +17,10 @@ I am building practical skills in cybersecurity and cloud computing, supported b
 
 | Category | Skills & Tools |
 |---|---|
-| **Security** | Burp Suite, Nmap, Metasploitable2, DVWA |
+| **Security** | Burp Suite, Nmap, Metasploitable2, DVWA, Golang |
 | **Operating Systems** | Parrot OS, Linux Mint, Windows |
 | **Networking & Virtualization** | Cisco Packet Tracer, VirtualBox, Virtual Machines |
-| **Cloud** | AWS (fundamentals), Oracle Cloud Infrastructure |
+| **Cloud** | AWS (fundamentals), Oracle Cloud Infrastructure, Golang |
 | **Programming** | Python, Java, JavaScript, Dart |
 | **Web, Mobile & APIs** | HTML, Flutter, APIs |
 | **Databases** | IBM DB2 Cloud |
